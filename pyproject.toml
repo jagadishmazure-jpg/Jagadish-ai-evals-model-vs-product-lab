@@ -1,0 +1,14 @@
+[build-system]
+requires=["setuptools>=61"]
+build-backend="setuptools.build_meta"
+[project]
+name="jagadish-ai-evals-model-vs-product-lab"
+version="0.1.0"
+description="Offline model vs product evaluation lab"
+requires-python=">=3.10"
+dependencies=[]
+[tool.setuptools.packages.find]
+where=["src"]
+[tool.pytest.ini_options]
+pythonpath=["src"]
+testpaths=["tests"]
